@@ -1,0 +1,1 @@
+secret = "opa_default_secret"
